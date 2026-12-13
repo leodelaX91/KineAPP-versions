@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "app": {
+    "version": "1.0.0",
+    "paquet": "v1/1.0.0/KineAPP-1.0.0.pkg",
+    "sha256": "d62aaa71b979cc490dbf06d08cae71e76198815a8dec1e4a42b286a7dff469b9",
+    "octets": 13819005,
+    "date": "13/12/2026",
+    "macos_min": "27.0",
+    "changements": [
+      "Première version de la V1, réécrite en Swift, qui remplace KinéAPP 0.15"
+    ]
+  },
+  "moteurs": []
+}
