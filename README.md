@@ -1,35 +1,94 @@
-# KinéAPP — versions à installer
+# KinéAPP bêta : guide d'installation
 
-Aide à la rédaction des bilans de kinésithérapie, entièrement sur le Mac (aucune donnée de patient ne le quitte).
-**Version bêta expérimentale** : elle ne pose aucun diagnostic et ne remplace pas le jugement clinique ; chaque
-document doit être relu et validé par le praticien.
+Aide à la rédaction des bilans de kinésithérapie, entièrement sur le Mac : aucune donnée de patient ne le quitte.
+**Version bêta expérimentale** : elle ne pose aucun diagnostic et ne remplace pas le jugement clinique. Relisez et
+validez chaque document.
 
-Dernière version : **1.0.0**
+Dernière version : **1.0.1**
 
-## Installer (première fois)
+## Avant de commencer
 
-Il faut un Mac Apple Silicon (M1 ou plus récent), **macOS 27 ou plus récent**, 16 Go de mémoire au moins
-(24 Go pour les modes « Qualité » et « Très haute qualité »).
+Il faut :
 
-1. Téléchargez **[KineAPP-1.0.0.pkg](https://github.com/leodelaX91/KineAPP-versions/raw/main/v1/1.0.0/KineAPP-1.0.0.pkg)**.
-2. Double-cliquez dessus. Si macOS refuse de l'ouvrir : Réglages Système → Confidentialité et sécurité → en bas,
-   **Ouvrir quand même**, puis confirmez.
-3. Suivez l'installateur (« Continuer », puis le mot de passe de votre Mac).
-4. KinéAPP s'ouvre : créez le coffre (mot de passe, puis un code de secours à noter sur papier).
-5. Autorisez les téléchargements quand l'app le propose (composants et modèle de rédaction, plusieurs Go).
+- un Mac avec puce Apple (M1 ou plus récent) ;
+- **macOS 27 ou plus récent** (menu Pomme → « À propos de ce Mac ») ;
+- **16 Go de mémoire au moins** ;
+- le mot de passe administrateur du Mac ;
+- une bonne connexion Internet et de la place sur le disque :
 
-## Mettre à jour
+| Mode de rédaction | Mémoire | À télécharger | Place libre à prévoir |
+|---|---|---|---|
+| Rapide | 16 Go | environ 36 Go | 40 Go |
+| Qualité | 24 Go | environ 20 Go | 25 Go |
+| Très haute qualité (lent) | 24 Go | environ 94 Go | 100 Go |
 
-Rien à télécharger ici : KinéAPP propose la nouvelle version quand elle est publiée (Réglages → Mises à jour).
+## 1. Installer l'app
+
+1. Téléchargez **[KineAPP-1.0.1.pkg](https://github.com/leodelaX91/KineAPP-versions/raw/main/v1/1.0.1/KineAPP-1.0.1.pkg)**.
+2. Dans le dossier Téléchargements, double-cliquez sur le fichier.
+3. macOS le bloque, c'est normal (l'app n'est pas enregistrée auprès d'Apple) : cliquez sur **Terminé**, surtout pas
+   sur « Placer dans la corbeille ».
+4. Ouvrez **Réglages Système → Confidentialité et sécurité** et descendez jusqu'à « Sécurité ».
+5. En face du message sur KinéAPP, cliquez sur **Ouvrir quand même**, puis confirmez.
+6. Suivez l'installateur et donnez le mot de passe du Mac.
+7. Ouvrez le dossier **Applications**, puis **KinéAPP bêta**.
+
+Si macOS annonce un élément ajouté en arrière-plan, laissez-le activé : c'est le coffre qui protège les données.
+
+## 2. Première ouverture
+
+Un assistant vous guide.
+
+1. Cliquez sur **Créer ou ouvrir le coffre**, puis choisissez un mot de passe.
+2. **Notez le code de secours sur papier.** Sans le mot de passe ni ce code, les données sont perdues.
+3. Lisez l'avertissement « version bêta ».
+4. Choisissez le mode de rédaction (celui marqué « conseillé » convient).
+5. Cochez **Autoriser les téléchargements**, puis cliquez sur **Tout télécharger**. C'est long : laissez le Mac
+   branché et l'app ouverte.
+6. Quand tout est « sur ce Mac », cliquez sur **Continuer**, puis **Commencer**.
+
+Au premier enregistrement, autorisez l'accès au micro.
+
+Pour la **bibliothèque** (vos cours et articles), ouvrez la rubrique « Bibliothèque » et téléchargez son modèle
+(environ 1,3 Go).
+
+## 3. Mettre à jour
+
+L'app cherche les nouvelles versions une fois par jour.
+
+1. Ouvrez **Réglages → Mises à jour → Rechercher les mises à jour**, puis cliquez sur **Installer…**
+2. Quand l'installateur s'ouvre, **quittez KinéAPP** (⌘Q) avant de continuer.
+3. Terminez l'installation, puis rouvrez l'app.
+
+Vos patients et vos modèles sont conservés. Il n'y a rien à retélécharger sur cette page.
+
+## 4. Sauvegarder
+
+Ouvrez **Réglages → Sauvegarde → Sauvegarder maintenant**, régulièrement, vers un disque externe.
+
+## En cas de problème
+
+- **Un téléchargement s'est arrêté, ou vous avez cliqué sur « Plus tard »** : cochez « Autoriser les
+  téléchargements » dans **Réglages → Réseau**, puis cliquez sur « Télécharger » pour chaque élément manquant dans
+  **Réglages → Modes et modèles**.
+- **L'app demande de coller une commande dans le Terminal** : ne collez rien, quittez l'app et relancez le fichier
+  d'installation.
+- **Autre chose** : notez le message affiché et envoyez-le à Léo, sans aucune information sur un patient.
+
+## Désinstaller
+
+Collez cette ligne dans le Terminal (les données chiffrées restent sur le Mac) :
+
+```bash
+sudo "/Library/Application Support/KineAPP V1 (essai)/Installation/desinstaller_kineapp_v1.sh"
+```
 
 ## Sécurité
 
-Chaque version est signée par la clé de publication de l'éditeur ; l'app installée refuse toute version non
-signée par elle. Empreinte de la clé (à confirmer avec Léo par un autre moyen que GitHub) :
+Chaque mise à jour est signée par la clé de publication de l'éditeur ; l'app installée refuse toute version non
+signée par elle. Empreinte de la clé, à confirmer avec Léo par un autre moyen que GitHub :
 
     SHA256:0EN4ibYyYAsBokFh9gnYZaJd48TFKGVuPqyhVoOf45Q
-
-La version 0.15 (l'ancienne application) n'est plus distribuée.
 
 Usage personnel et expérimental entre confrères. Une diffusion plus large d'un logiciel qui aide à rédiger des
 bilans peut relever du règlement européen sur les dispositifs médicaux.

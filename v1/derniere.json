@@ -1,14 +1,16 @@
 {
   "format": 1,
   "app": {
-    "version": "1.0.0",
-    "paquet": "v1/1.0.0/KineAPP-1.0.0.pkg",
-    "sha256": "d62aaa71b979cc490dbf06d08cae71e76198815a8dec1e4a42b286a7dff469b9",
-    "octets": 13819005,
-    "date": "13/12/2026",
+    "version": "1.0.1",
+    "paquet": "v1/1.0.1/KineAPP-1.0.1.pkg",
+    "sha256": "1467a92c196f07db6868590f5da0217de7b643e88cce7b6402cae455b4e98d2d",
+    "octets": 27866053,
+    "date": "14/12/2026",
     "macos_min": "27.0",
     "changements": [
-      "Première version de la V1, réécrite en Swift, qui remplace KinéAPP 0.15"
+      "Première installation complète sur un Mac neuf (transcription et bibliothèque comprises)",
+      "L'assistant du premier lancement télécharge tout en une fois, et le composant de rédaction s'installe aussi depuis les Réglages",
+      "Version distribuée protégée contre le débogage"
     ]
   },
   "moteurs": []
