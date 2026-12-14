@@ -90,5 +90,4 @@ signée par elle. Empreinte de la clé, à confirmer avec Léo par un autre moye
 
     SHA256:0EN4ibYyYAsBokFh9gnYZaJd48TFKGVuPqyhVoOf45Q
 
-Usage personnel et expérimental entre confrères. Une diffusion plus large d'un logiciel qui aide à rédiger des
-bilans peut relever du règlement européen sur les dispositifs médicaux.
+Usage personnel et expérimental entre confrères.
