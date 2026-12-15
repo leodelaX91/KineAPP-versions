@@ -10,7 +10,7 @@ Dernière version : **1.0.1**
 
 Il faut :
 
-- un Mac avec puce Apple (M1 ou plus récent) ;
+- un Mac avec **puce Apple M3 ou plus récente** (M1 et M2 ne sont pas pris en charge) ;
 - **macOS 27 ou plus récent** (menu Pomme → « À propos de ce Mac ») ;
 - **16 Go de mémoire au moins** ;
 - le mot de passe administrateur du Mac ;
