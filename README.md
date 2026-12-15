@@ -68,6 +68,10 @@ Ouvrez **Réglages → Sauvegarde → Sauvegarder maintenant**, régulièrement,
 
 ## En cas de problème
 
+- **L'installateur refuse de continuer** : il indique la raison. Les causes possibles sont macOS plus ancien que 27, puce M1 ou
+  M2 (ou processeur Intel), moins de 16 Go de mémoire. Ces limites ne se contournent pas. Cette vérification est ajoutée
+  aux installateurs publiés à partir de la prochaine version ; la 1.0.1 refuse déjà macOS plus ancien que 27 et les Mac Intel,
+  mais sans message précis.
 - **Un téléchargement s'est arrêté, ou vous avez cliqué sur « Plus tard »** : cochez « Autoriser les
   téléchargements » dans **Réglages → Réseau**, puis cliquez sur « Télécharger » pour chaque élément manquant dans
   **Réglages → Modes et modèles**.
