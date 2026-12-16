@@ -1,14 +1,17 @@
 {
   "format": 1,
   "app": {
-    "version": "1.0.3",
-    "paquet": "v1/1.0.3/KineAPP-1.0.3.pkg",
-    "sha256": "1a8af958ddaa1041c2f91aaaa4ca946d4c5ae90d12193fd365b059888eafe4f2",
-    "octets": 28391177,
+    "version": "1.0.4",
+    "paquet": "v1/1.0.4/KineAPP-1.0.4.pkg",
+    "sha256": "e7a9783c3d567688c91f958f2fd7f357eb1f02c00f8fc16c3192fda048ca6d8d",
+    "octets": 28549226,
     "date": "16/12/2026",
     "macos_min": "27.0",
     "changements": [
-      "L'installateur refuse, avec un message clair, les Mac trop anciens : macOS avant 27, puce avant M3, moins de 16 Go de mémoire"
+      "Bilan : plusieurs trames à la fois, chaque libellé écrit une seule fois, réponses Oui/Non en un clic et cases droite et gauche",
+      "Page du bilan en cartes à retirer, rajouter et agrandir, avec le bodychart et les questionnaires même quand une trame est choisie",
+      "Pause et reprise de tous les enregistrements",
+      "Séances : supersets et séries dégressives (dropsets)"
     ]
   },
   "moteurs": []
