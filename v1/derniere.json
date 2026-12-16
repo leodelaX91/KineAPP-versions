@@ -1,16 +1,19 @@
 {
   "format": 1,
   "app": {
-    "version": "1.0.1",
-    "paquet": "v1/1.0.1/KineAPP-1.0.1.pkg",
-    "sha256": "1467a92c196f07db6868590f5da0217de7b643e88cce7b6402cae455b4e98d2d",
-    "octets": 27866053,
-    "date": "14/12/2026",
+    "version": "1.0.2",
+    "paquet": "v1/1.0.2/KineAPP-1.0.2.pkg",
+    "sha256": "1d16444a8d342839a87da2afb26e13054b8b39b62b2e311d458d157fb9313bcd",
+    "octets": 28389705,
+    "date": "16/12/2026",
     "macos_min": "27.0",
     "changements": [
-      "Première installation complète sur un Mac neuf (transcription et bibliothèque comprises)",
-      "L'assistant du premier lancement télécharge tout en une fois, et le composant de rédaction s'installe aussi depuis les Réglages",
-      "Version distribuée protégée contre le débogage"
+      "Importer un bilan dans le dossier (PDF, Word, scan ou texte collé) et ajouter des notes libres, lus par les courriers et « Demander à l'IA »",
+      "Nouvelle version proposée à l'ouverture de l'app",
+      "Questionnaire possible pendant l'enregistrement du bilan",
+      "Largeur réglable entre les notes et la trame du bilan",
+      "Dictées de l'iPhone par iCloud",
+      "« Depuis l'iPhone » n'est plus grisé"
     ]
   },
   "moteurs": []

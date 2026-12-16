@@ -4,7 +4,7 @@ Aide à la rédaction des bilans de kinésithérapie, entièrement sur le Mac : 
 **Version bêta expérimentale** : elle ne pose aucun diagnostic et ne remplace pas le jugement clinique. Relisez et
 validez chaque document.
 
-Dernière version : **1.0.1**
+Dernière version : **1.0.2**
 
 ## Avant de commencer
 
@@ -24,7 +24,7 @@ Il faut :
 
 ## 1. Installer l'app
 
-1. Téléchargez **[KineAPP-1.0.1.pkg](https://github.com/leodelaX91/KineAPP-versions/raw/main/v1/1.0.1/KineAPP-1.0.1.pkg)**.
+1. Téléchargez **[KineAPP-1.0.2.pkg](https://github.com/leodelaX91/KineAPP-versions/raw/main/v1/1.0.2/KineAPP-1.0.2.pkg)**.
 2. Dans le dossier Téléchargements, double-cliquez sur le fichier.
 3. macOS le bloque, c'est normal (l'app n'est pas enregistrée auprès d'Apple) : cliquez sur **Terminé**, surtout pas
    sur « Placer dans la corbeille ».
@@ -54,7 +54,8 @@ Pour la **bibliothèque** (vos cours et articles), ouvrez la rubrique « Bibliot
 
 ## 3. Mettre à jour
 
-L'app cherche les nouvelles versions une fois par jour.
+Depuis la version 1.0.2, l'app cherche une nouvelle version à chaque ouverture et vous la propose, si « Mises à jour
+automatiques » est coché. Sinon :
 
 1. Ouvrez **Réglages → Mises à jour → Rechercher les mises à jour**, puis cliquez sur **Installer…**
 2. Quand l'installateur s'ouvre, **quittez KinéAPP** (⌘Q) avant de continuer.
