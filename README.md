@@ -10,7 +10,7 @@ Dernière version : **1.0.2**
 
 Il faut :
 
-- un Mac avec puce Apple (M1 ou plus récent) ;
+- un Mac avec **puce Apple M3 ou plus récente** (M1 et M2 ne sont pas pris en charge) ;
 - **macOS 27 ou plus récent** (menu Pomme → « À propos de ce Mac ») ;
 - **16 Go de mémoire au moins** ;
 - le mot de passe administrateur du Mac ;
@@ -69,6 +69,10 @@ Ouvrez **Réglages → Sauvegarde → Sauvegarder maintenant**, régulièrement,
 
 ## En cas de problème
 
+- **L'installateur refuse de continuer** : il indique la raison. Les causes possibles sont macOS plus ancien que 27, puce M1 ou
+  M2 (ou processeur Intel), moins de 16 Go de mémoire. Ces limites ne se contournent pas. Cette vérification est ajoutée
+  aux installateurs publiés à partir de la prochaine version ; la 1.0.1 refuse déjà macOS plus ancien que 27 et les Mac Intel,
+  mais sans message précis.
 - **Un téléchargement s'est arrêté, ou vous avez cliqué sur « Plus tard »** : cochez « Autoriser les
   téléchargements » dans **Réglages → Réseau**, puis cliquez sur « Télécharger » pour chaque élément manquant dans
   **Réglages → Modes et modèles**.
