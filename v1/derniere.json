@@ -1,14 +1,15 @@
 {
   "format": 1,
   "app": {
-    "version": "1.0.6",
-    "paquet": "v1/1.0.6/KineAPP-1.0.6.pkg",
-    "sha256": "4e7fd085ca55ff810c8b62d61474daff1cb02ac5395ff9035f75ad072d438072",
-    "octets": 28782296,
+    "version": "1.0.7",
+    "paquet": "v1/1.0.7/KineAPP-1.0.7.pkg",
+    "sha256": "47c0c2da2972ac55f52a394dafd497179fe9f96e3ce05a7a60d4b10ad552e9ba",
+    "octets": 28842861,
     "date": "18/12/2026",
     "macos_min": "27.0",
     "changements": [
-      "Redémarrage automatique à la fin d'une mise à jour : KinéAPP se ferme puis se rouvre toute seule"
+      "Cartes de la consultation déplaçables par glisser-déposer",
+      "le bandeau d'enregistrement ramène à la page du bilan et reste visible dans les Réglages"
     ]
   },
   "moteurs": []
