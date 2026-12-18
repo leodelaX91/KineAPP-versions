@@ -1,17 +1,16 @@
 {
   "format": 1,
   "app": {
-    "version": "1.0.4",
-    "paquet": "v1/1.0.4/KineAPP-1.0.4.pkg",
-    "sha256": "e7a9783c3d567688c91f958f2fd7f357eb1f02c00f8fc16c3192fda048ca6d8d",
-    "octets": 28549226,
-    "date": "16/12/2026",
+    "version": "1.0.5",
+    "paquet": "v1/1.0.5/KineAPP-1.0.5.pkg",
+    "sha256": "e944fbc32b83804445226b56265445f211149751dc5f6d48e5ac7869a591176f",
+    "octets": 28779244,
+    "date": "18/12/2026",
     "macos_min": "27.0",
     "changements": [
-      "Bilan : plusieurs trames à la fois, chaque libellé écrit une seule fois, réponses Oui/Non en un clic et cases droite et gauche",
-      "Page du bilan en cartes à retirer, rajouter et agrandir, avec le bodychart et les questionnaires même quand une trame est choisie",
-      "Pause et reprise de tous les enregistrements",
-      "Séances : supersets et séries dégressives (dropsets)"
+      "Planification par cycles dans l'onglet Séances (force, endurance, puissance, pliométrie ou cycle personnalisé, frise, bilan de cycle)",
+      "Cartes de la consultation : plus de chevauchement",
+      "Dossier mis à la corbeille : retour à l'accueil"
     ]
   },
   "moteurs": []
