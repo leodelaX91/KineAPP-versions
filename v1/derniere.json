@@ -1,16 +1,14 @@
 {
   "format": 1,
   "app": {
-    "version": "1.0.5",
-    "paquet": "v1/1.0.5/KineAPP-1.0.5.pkg",
-    "sha256": "e944fbc32b83804445226b56265445f211149751dc5f6d48e5ac7869a591176f",
-    "octets": 28779244,
+    "version": "1.0.6",
+    "paquet": "v1/1.0.6/KineAPP-1.0.6.pkg",
+    "sha256": "4e7fd085ca55ff810c8b62d61474daff1cb02ac5395ff9035f75ad072d438072",
+    "octets": 28782296,
     "date": "18/12/2026",
     "macos_min": "27.0",
     "changements": [
-      "Planification par cycles dans l'onglet Séances (force, endurance, puissance, pliométrie ou cycle personnalisé, frise, bilan de cycle)",
-      "Cartes de la consultation : plus de chevauchement",
-      "Dossier mis à la corbeille : retour à l'accueil"
+      "Redémarrage automatique à la fin d'une mise à jour : KinéAPP se ferme puis se rouvre toute seule"
     ]
   },
   "moteurs": []
